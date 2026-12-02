@@ -14,7 +14,7 @@
 </div>
 
 > [!TIP]
-> ### <!-- QUOTE --> Automation is self-respect. <!-- /QUOTE -->
+> ### <!-- QUOTE --> The cloud is just someone else’s computer. <!-- /QUOTE -->
 
 
 ## About Me
