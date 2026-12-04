@@ -14,7 +14,7 @@
 </div>
 
 > [!TIP]
-> ### <!-- QUOTE --> The cloud is just someone else’s computer. <!-- /QUOTE -->
+> ### <!-- QUOTE --> Dark mode improves coding by at least 20%. <!-- /QUOTE -->
 
 
 ## About Me
