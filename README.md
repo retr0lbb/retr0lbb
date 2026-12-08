@@ -14,7 +14,7 @@
 </div>
 
 > [!TIP]
-> ### <!-- QUOTE --> Dark mode improves coding by at least 20%. <!-- /QUOTE -->
+> ### <!-- QUOTE --> Coding is the art of breaking problems into smaller problems. <!-- /QUOTE -->
 
 
 ## About Me
