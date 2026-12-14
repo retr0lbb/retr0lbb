@@ -14,7 +14,7 @@
 </div>
 
 > [!TIP]
-> ### <!-- QUOTE --> Frontend developers center divs professionally. <!-- /QUOTE -->
+> ### <!-- QUOTE --> The stack trace is trying its best. <!-- /QUOTE -->
 
 
 ## About Me
