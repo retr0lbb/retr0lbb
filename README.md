@@ -14,7 +14,7 @@
 </div>
 
 > [!TIP]
-> ### <!-- QUOTE --> The stack trace is trying its best. <!-- /QUOTE -->
+> ### <!-- QUOTE --> A bug fixed today returns tomorrow with friends. <!-- /QUOTE -->
 
 
 ## About Me
