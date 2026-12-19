@@ -14,7 +14,7 @@
 </div>
 
 > [!TIP]
-> ### <!-- QUOTE --> A bug fixed today returns tomorrow with friends. <!-- /QUOTE -->
+> ### <!-- QUOTE --> Every bug starts with confidence. <!-- /QUOTE -->
 
 
 ## About Me
