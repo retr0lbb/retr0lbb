@@ -14,7 +14,7 @@
 </div>
 
 > [!TIP]
-> ### <!-- QUOTE --> Every bug starts with confidence. <!-- /QUOTE -->
+> ### <!-- QUOTE --> Coding late at night feels faster. <!-- /QUOTE -->
 
 
 ## About Me
