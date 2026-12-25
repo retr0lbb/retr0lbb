@@ -14,7 +14,7 @@
 </div>
 
 > [!TIP]
-> ### <!-- QUOTE --> Coding late at night feels faster. <!-- /QUOTE -->
+> ### <!-- QUOTE --> Any fool can write code that a computer can understand. Good programmers write code that humans can understand. — Martin Fowler <!-- /QUOTE -->
 
 
 ## About Me
