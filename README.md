@@ -14,7 +14,7 @@
 </div>
 
 > [!TIP]
-> ### <!-- QUOTE --> Sleep is temporary. Production is forever. <!-- /QUOTE -->
+> ### <!-- QUOTE --> Computers are deterministic. Projects are not. <!-- /QUOTE -->
 
 
 ## About Me
