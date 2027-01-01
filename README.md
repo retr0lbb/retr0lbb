@@ -14,7 +14,7 @@
 </div>
 
 > [!TIP]
-> ### <!-- QUOTE --> Computers are deterministic. Projects are not. <!-- /QUOTE -->
+> ### <!-- QUOTE --> A green test suite feels illegal. <!-- /QUOTE -->
 
 
 ## About Me
